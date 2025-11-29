@@ -1,7 +1,7 @@
 import * as THREE from './libs/three.module.js';
 import { OrbitControls } from './libs/OrbitControls.js';
 import * as CANNON from './libs/cannon-es.js';
-import Stats from './libs/stats.min.js';
+import Stats from './libs/Stats.min.js';
 import { FractureObject } from './FractureObject.js';
 import { WorldManager } from './WorldManager.js';
 import { HouseAssembly } from './HouseAssembly.js';
